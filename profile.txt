@@ -1,3 +1,5 @@
 Student Name: MUHAMMAD AMMAR NASRULLAH BIN MOHD ZAKI
 Class:2DVMISK
 Course: Basic Git and GitHub
+
+Git is used to track changes in project files.
